@@ -3,6 +3,7 @@
   * [Getting Started](#getting-started)
     * [Setting up Extra Life](#setting-up-extra-life)
     * [Setting up Incentives](#setting-up-incentives)
+    * [Setting up MixItUp](#setting-up-mixitup)
   * [Gameplay](#gameplay)
     * [Game Format](#game-format)
     * [Rules](#rules)
@@ -20,7 +21,7 @@
         * [Both](#both)
         * [None](#none)
       * [Boogie Effect Settings](#boogie-effect-settings)
-        * [particle](#particle)
+        * [Particle](#particle)
         * [Icon](#icon)
         * [Both](#both-1)
         * [None](#none-1)
@@ -82,6 +83,24 @@ Life, Boogie, and Loot Drop incentives can be automated, however; when you set u
 - Boogie incentive ID: 77813
 - Life incentive ID: 77814
 - Loot Drop incentive ID: 77815
+
+### Setting up MixItUp
+(Thank you MathgirlJK for this tutorial)
+
+Donordrive can be connected through services which opens up several events and special identifiers that can be used to create alerts. Here are some screen shots from the MixItUp Wiki.
+
+![miu_wiki1](miu_wiki1.png)
+![miu_wiki2](miu_wiki2.png)
+
+On the Services menu, select Donor Drive -> select Extra Life -> add your ID or link -> toggle Include Team Donations and Events if you would like to team donation alerts available or toggle off if you only want individual donations.
+
+![miu1](miu1.png)
+
+The link didn't work for me (could be because I had just updated it), but the participant ID did. Make sure to click "Log In".
+
+Under events, go to Donations, then set up commands for the Donor Drive events. Note: there is a 1 minute delay between a donation and an event alert in MixItUp.
+
+![miu2](miu2.png)
 
 ## Gameplay
 In this section, we will go over the minecraft side of the event. This includes the game format, rules, lives, boogiemen, prizes, loot, and side quests.
