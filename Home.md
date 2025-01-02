@@ -375,7 +375,7 @@ This will send a chat message and a toast notification to the player who receive
 ##### None
 `/settings donation none`
 
-This won't send any notifications to the player who received the donation.
+This won't send any in-game notifications to the player who received the donation.
 
 ### Parties/Teams
 
