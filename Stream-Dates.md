@@ -2,7 +2,7 @@
 
 - January 4th
 - January 11th
-- January 19th
+- January 18th
 - January 25th
 - February 1st
 
