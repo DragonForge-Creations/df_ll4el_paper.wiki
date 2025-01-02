@@ -3,7 +3,6 @@
   * [Getting Started](#getting-started)
     * [Setting up Extra Life](#setting-up-extra-life)
     * [Setting up Incentives](#setting-up-incentives)
-    * [Donations](#donations)
   * [Gameplay](#gameplay)
     * [Game Format](#game-format)
     * [Rules](#rules)
@@ -16,12 +15,20 @@
     * [Side Quests](#side-quests)
     * [Settings](#settings)
       * [Life Effect Settings](#life-effect-settings)
-        * [toast](#toast)
-        * [totem](#totem)
-        * [both](#both)
-        * [none](#none)
+        * [Toast](#toast)
+        * [Totem](#totem)
+        * [Both](#both)
+        * [None](#none)
       * [Boogie Effect Settings](#boogie-effect-settings)
+        * [particle](#particle)
+        * [Icon](#icon)
+        * [Both](#both-1)
+        * [None](#none-1)
       * [Donation Effect Settings](#donation-effect-settings)
+        * [Chat](#chat)
+        * [Toast](#toast-1)
+        * [Both](#both-2)
+        * [None](#none-2)
     * [Parties/Teams](#partiesteams)
   * [FAQ](#faq)
 <!-- TOC -->
@@ -75,8 +82,6 @@ Life, Boogie, and Loot Drop incentives can be automated, however; when you set u
 - Boogie incentive ID: 77813
 - Life incentive ID: 77814
 - Loot Drop incentive ID: 77815
-
-### Donations
 
 ## Gameplay
 In this section, we will go over the minecraft side of the event. This includes the game format, rules, lives, boogiemen, prizes, loot, and side quests.
@@ -141,32 +146,80 @@ Each week an advancement will be announced in the first 15 minutes of the sessio
 This year we will be rolling out some new features that will be available to all players. These features are designed to make donation tracking a little easier so players don't _have_ to set up complicated donation notification systems. The settings we will go over in this section are [Life Effect Settings](#life-effect-settings), [Boogie Effect Settings](#boogie-effect-settings), and [Donation Effect Settings](#donation-effect-settings).
 
 #### Life Effect Settings
-In this section we will go over the settings you can use for life effects. This refers to the effects that will happen when you recieve a life donation. Below are the settings you can use and what they do.
+In this section, we will go over the settings you can use for life effects. This refers to the effects that will happen when you receive a life donation. Below are the settings you can use and what they do.
 
-##### toast
+##### Toast
 `/settings life toast`
 
-Sends a toast notification to the player who received the life donation.![](donation_toast.png)
+Sends a toast notification to the player who received the life donation.![](life_toast.gif)
 
-##### totem
+##### Totem
 `/settings life totem`
 
-Plays a custom totem animation for the player who received the life donation. ![](donation_totem.gif)
+Plays a custom totem animation for the player who received the life donation. ![](life_totem.gif)
 
-##### both
+##### Both
 `/settings life both`
 
-Sends a toast notification and plays a custom totem animation for the player who received the life donation. ![](donation_both.gif)
+Sends a toast notification and plays a custom totem animation for the player who received the life donation. ![](life_both.gif)
 
-##### none
+##### None
 `/settings life none`
 
-Disables all life effect settings, except for the chat message that is sent to the player who received the life donation. ![](donation_none.png)
+Disables all life effect settings, except for the chat message that is sent to the player who received the life donation. ![](life_none.gif)
 
 #### Boogie Effect Settings
+In this section, we will go over the settings you can use for boogie effects. This refers to the effects that will happen when you become a boogieman. Below are the settings you can use and what they do.
+
+##### particle
+`/settings boogie particle`
+
+This will enable particles to appear at your feet when you are a boogieman. ![](boogie_particle.gif)
+Due to concerns about visibility, these particles are smaller and disappear faster than normal.
+
+##### Icon
+`/settings boogie icon`
+
+This will render an icon in the bottom right corner of your screen when you are a boogieman. ![](boogie_icon.gif)
+
+##### Both
+`/settings boogie both`
+
+This will enable particles to appear at your feet and render an icon in the bottom right corner of your screen when you are a boogieman. ![](boogie_both.gif)
+
+##### None
+`/settings boogie none`
+
+Disables all boogie effect settings. ![](boogie_none.gif)
 
 #### Donation Effect Settings
+In this section, we will go over the settings you can use for donation effects. This refers to the effects that will happen when you receive a donation. Below are the settings you can use and what they do.
+
+##### Chat
+`/settings donation chat`
+
+This will send a chat message to the player who received the donation. ![](donation_chat.gif)
+
+##### Toast
+`/settings donation toast`
+
+This will send a toast notification to the player who received the donation. ![](donation_toast.gif)
+
+##### Both
+`/settings donation both`
+
+This will send a chat message and a toast notification to the player who received the donation. ![](donation_both.gif)
+
+##### None
+`/settings donation none`
+
+This won't send any notifications to the player who received the donation.
 
 ### Parties/Teams
+Another new feature we are trying this year has to do with the teams you've been assigned to. You will be put into a "party" with your 2 other team members, this won't affect gameplay, but it will give you the ability to send messages to just your team. If you just need to send one message to your team you can use the command /party chat <message here>, or you can toggle party chat on or off by just running the command /party chat. When party chat is on, all normal messages will be sent to your party instead of the rest of the server, but when party chat is off, your chat messages will send globally like normal.
 
 ## FAQ
+- Q: What extra steps do I need to do for my global incentives?
+  - A: All you need to do is set the description of your incentive to include the incentive ID at the end of the description, be sure not to include any extra spaces or characters after the last digit of the ID. [Here's a list of the IDs](#setting-up-incentives)
+- Q: How do I set up my Life Incentive to update every week?
+  - A: There are 2 ways you can do this, you can either set up a new incentive every week (made easy by Extra Life's Start/End date feature), or you can set up a single incentive and update the price every week. If you choose to set up multiple incentives with end-dates, be sure to include the incentive ID at the end of the description.
