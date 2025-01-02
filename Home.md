@@ -171,10 +171,11 @@ Disables all life effect settings, except for the chat message that is sent to t
 #### Boogie Effect Settings
 In this section, we will go over the settings you can use for boogie effects. This refers to the effects that will happen when you become a boogieman. Below are the settings you can use and what they do.
 
-##### particle
+##### Particle
 `/settings boogie particle`
 
 This will enable particles to appear at your feet when you are a boogieman. ![](boogie_particle.gif)
+
 Due to concerns about visibility, these particles are smaller and disappear faster than normal.
 
 ##### Icon
@@ -216,10 +217,10 @@ This will send a chat message and a toast notification to the player who receive
 This won't send any notifications to the player who received the donation.
 
 ### Parties/Teams
-Another new feature we are trying this year has to do with the teams you've been assigned to. You will be put into a "party" with your 2 other team members, this won't affect gameplay, but it will give you the ability to send messages to just your team. If you just need to send one message to your team you can use the command /party chat <message here>, or you can toggle party chat on or off by just running the command /party chat. When party chat is on, all normal messages will be sent to your party instead of the rest of the server, but when party chat is off, your chat messages will send globally like normal.
+A new feature we are trying this year has to do with the teams you've been assigned to. You will be put into a "party" with your 2 other team members, this won't affect gameplay, but it will give you the ability to send messages to just your team. If you just need to send one message to your team you can use the command /party chat <message here>, or you can toggle party chat on or off by just running the command /party chat. When party chat is on, all normal messages will be sent to your party instead of the rest of the server, but when party chat is off, your chat messages will send globally like normal.
 
 ## FAQ
 - Q: What extra steps do I need to do for my global incentives?
   - A: All you need to do is set the description of your incentive to include the incentive ID at the end of the description, be sure not to include any extra spaces or characters after the last digit of the ID. [Here's a list of the IDs](#setting-up-incentives)
 - Q: How do I set up my Life Incentive to update every week?
-  - A: There are 2 ways you can do this, you can either set up a new incentive every week (made easy by Extra Life's Start/End date feature), or you can set up a single incentive and update the price every week. If you choose to set up multiple incentives with end-dates, be sure to include the incentive ID at the end of the description.
+  - A: There are two ways you can do this, you can either set up a new incentive every week (made easy by Extra Life's Start/End date feature), or you can set up a single incentive and update the price every week. If you choose to set up multiple incentives with end-dates, be sure to include the incentive ID at the end of the description.
