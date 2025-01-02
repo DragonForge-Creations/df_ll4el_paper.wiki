@@ -110,9 +110,9 @@ And use the Password: ChaosGremlin
 ---
 
 Life, Boogie, and Loot Drop incentives can be automated, however; when you set up your incentive, you MUST include the incentive ID at the end of the incentive description ![](incentive_id.png)
-- Boogie incentive ID: 77813
-- Life incentive ID: 77814
-- Loot Drop incentive ID: 77815
+- Boogie incentive ID: `77813`
+- Life incentive ID: `77814`
+- Loot Drop incentive ID: `77815`
 
 ### Setting up MixItUp
 
@@ -384,8 +384,8 @@ This won't send any in-game notifications to the player who received the donatio
 A new feature we are trying this year has to do with the teams you've been assigned to.
 You will be put into a "party" with your two other team members,
 this won't affect gameplay, but it will allow you to send messages to just your team.
-If you just need to send one message to your team, you can use the command /party chat <message here>,
-or you can toggle party chat on or off by just running the command /party chat.
+If you just need to send one message to your team, you can use the command `/party chat <message here>`,
+or you can toggle party chat on or off by just running the command `/party chat`.
 When party chat is on, all normal messages will be sent to your party instead of the rest of the server,
 but when party chat is off, your chat messages will send globally like normal.
 
