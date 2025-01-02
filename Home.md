@@ -35,43 +35,43 @@ Setting up an Extra Life page:
 Go to https://www.extra-life.org/ and click "Sign Up"
 Returning players, login on the next step, new players, please fill out the requested boxes.
 
-![](assets\extra_life_signup.png)
+![](extra_life_signup.png)
 
 Extra Life will prompt you to pick a participant type. Classic meets all our needs for this event, there is no need to sign up for Platinum.
 
-![](assets\extra_life_participant_type.png)
+![](extra_life_participant_type.png)
 
 You can join a team here during creation, but I would recommend setting your account to individual until you have completed set up, then joining later to prevent showing your name
 
-![](assets\extra_life_team.png)
+![](extra_life_team.png)
 
 The next page has your fundraising goal (minimum $100) and a place for you to select your hospital of choice. By default, it will go to the generic Extra Life pool, unless you change it to something different.
 The address information is for tax purposes, please don't forget to fill this out!
 While the mobile phone section is optional, I highly recommend it! As a streamer, it can be difficult to watch your dashboard, and the text notifications come in clutch while you are live, or for catching sneaky offline donations.
 
-![](assets\extra_life_goal.png)
+![](extra_life_goal.png)
 
 Once you confirm your account, you should land on your personal page. Take the time to upload an avatar, update your name, and set goals/milestones. DO NOT FORGET TO CHANGE YOUR NAME
 
-![](assets\extra_life_profile.png)
+![](extra_life_profile.png)
 
 Next, go to your settings on your page, located here:
 
-![](assets\extra_life_settings.png)
+![](extra_life_settings.png)
 
 Grab your page link (totally optional to update it! I have updated mine, but this is not required) and page your link in the [links](https://discord.com/channels/1314394727214219345/1314425983641718915) channel. Player handlers will need this link so we can attach your page to your player before the start of session 1.
 
-![](assets\extra_life_link.png)
+![](extra_life_link.png)
 
 Also! This did not exist before, but Extra Life now has a widget that you can add to your stream! Head on over to toolkit on the main navigation bar, and look for the Extra Life Helper
 
-![](assets\extra_life_widget.png)
+![](extra_life_widget.png)
 
 To join the team, go to this link: https://www.extra-life.org/team/DragonfellSMP
 And use the Password: ChaosGremlin
 
 ### Setting up Incentives
-Life, Boogie, and Loot Drop incentives can be automated, however; when you set up your incentive, you MUST include the incentive ID at the end of the incentive description ![](assets\incentive_id.png)
+Life, Boogie, and Loot Drop incentives can be automated, however; when you set up your incentive, you MUST include the incentive ID at the end of the incentive description ![](incentive_id.png)
 - Boogie incentive ID: 77813
 - Life incentive ID: 77814
 - Loot Drop incentive ID: 77815
@@ -146,22 +146,22 @@ In this section we will go over the settings you can use for life effects. This 
 ##### toast
 `/settings life toast`
 
-Sends a toast notification to the player who received the life donation.![](assets\donation_toast.png)
+Sends a toast notification to the player who received the life donation.![](donation_toast.png)
 
 ##### totem
 `/settings life totem`
 
-Plays a custom totem animation for the player who received the life donation. ![](assets\donation_totem.gif)
+Plays a custom totem animation for the player who received the life donation. ![](donation_totem.gif)
 
 ##### both
 `/settings life both`
 
-Sends a toast notification and plays a custom totem animation for the player who received the life donation. ![](assets\donation_both.gif)
+Sends a toast notification and plays a custom totem animation for the player who received the life donation. ![](donation_both.gif)
 
 ##### none
 `/settings life none`
 
-Disables all life effect settings, except for the chat message that is sent to the player who received the life donation. ![](assets\donation_none.png)
+Disables all life effect settings, except for the chat message that is sent to the player who received the life donation. ![](donation_none.png)
 
 #### Boogie Effect Settings
 
