@@ -151,10 +151,10 @@ In this section, we will go over the minecraft side of the event. This includes 
 
 ---
 
-Session 1 starts at January 4, 2025 10:00 AM (CST) with a group huddle, a quick event overview,
+Session 1 starts at `January 4, 2025 10:00 AM` (CST) with a group huddle, a quick event overview,
 reveals of this season's "twists" then all players will be released into the world at the same time.
 The session runs for 3 hours, with boogie rolls occurring at every half-hour and hour mark.
-There will be a scheduled brb 10 minutes before the third boogie roll, at 11:20 AM.
+There will be a scheduled brb 10 minutes before the third boogie roll, at `11:20 AM`.
 Please be sure to return from brb in time for the roll.
 The end of the session will be announced in-game, kicking off the hour of grind time.
 Use this time to work in and around your base, but don't venture too far,
