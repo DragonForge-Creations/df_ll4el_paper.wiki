@@ -38,11 +38,25 @@
 
 ---
 
-The Dragonfell SMP is putting on a charity event for Extra Life! We are raising money for the Children's Miracle Network Hospitals. We are playing Minecraft in Semi-Hardcore mode where you'll start off with 3 lives. Once those are gone you are out of the game. The last person standing will be the winner! The event starts January 4th and ends on February 1st. More information about the Dragonfell team can be found [here](https://www.extra-life.org/index.cfm?fuseaction=donorDrive.team&teamID=69005).
+The Dragonfell SMP is putting on a charity event for Extra Life!
+We are raising money for the Children's Miracle Network Hospitals.
+We are playing Minecraft in Semi-Hardcore mode where you'll start off with three lives.
+Once those are gone, you are out of the game.
+The last person standing will be the winner!
+The event starts January 4th and ends on February 1st.
+More information about the Dragonfell team can be found [here](https://www.extra-life.org/index.cfm?fuseaction=donorDrive.team&teamID=69005).
 
 ## Getting Started
 
 ---
+
+You'll need
+to complete at least [setting up extra life](#setting-up-extra-life)
+and [setting-up incentives](#setting-up-incentives) before the event starts
+(even if you don't plan on having donations show up in-game. If this is the case,
+check out [this settings command](#none-2) to disable in-game donation alerts).
+Optionally, if you're using MixItUp and want donations to show up in your OBS instead of or as well as in-game,
+you can check out the [setting-up MixItUp](#setting-up-mixitup) tutorial MathgirlJK provided.
 
 ### Setting up Extra Life
 
@@ -58,17 +72,21 @@ Extra Life will prompt you to pick a participant type. Classic meets all our nee
 
 ![](extra_life_participant_type.png)
 
-You can join a team here during creation, but I would recommend setting your account to individual until you have completed set up, then joining later to prevent showing your name
+You can join a team here during creation,
+but I would recommend setting your account to individual until you have completely set up,
+then joining later to prevent showing your name
 
 ![](extra_life_team.png)
 
 The next page has your fundraising goal (minimum $100) and a place for you to select your hospital of choice. By default, it will go to the generic Extra Life pool, unless you change it to something different.
-The address information is for tax purposes, please don't forget to fill this out!
-While the mobile phone section is optional, I highly recommend it! As a streamer, it can be difficult to watch your dashboard, and the text notifications come in clutch while you are live, or for catching sneaky offline donations.
+The address information is for tax purposes, please remember to fill this out!
+While the mobile phone section is optional, I highly recommend it! As a streamer, it can be challenging to watch your dashboard, and the text notifications come in clutch while you are live, or for catching sneaky offline donations.
 
 ![](extra_life_goal.png)
 
-Once you confirm your account, you should land on your personal page. Take the time to upload an avatar, update your name, and set goals/milestones. DO NOT FORGET TO CHANGE YOUR NAME
+Once you confirm your account, you should land on your personal page.
+Take the time to upload an avatar, update your name, and set goals/milestones.
+REMEMBER TO CHANGE YOUR NAME
 
 ![](extra_life_profile.png)
 
@@ -102,18 +120,24 @@ Life, Boogie, and Loot Drop incentives can be automated, however; when you set u
 
 (Thank you MathgirlJK for this tutorial)
 
-Donordrive can be connected through services which opens up several events and special identifiers that can be used to create alerts. Here are some screen shots from the MixItUp Wiki.
+Donordrive can be connected through services that open up several events and special identifiers
+that can be used to create alerts.
+Here are some screenshots from the [MixItUp Wiki](https://wiki.mixitupapp.com/en/services/donor-drive).
 
 ![miu_wiki1](miu_wiki1.png)
 ![miu_wiki2](miu_wiki2.png)
 
-On the Services menu, select Donor Drive -> select Extra Life -> add your ID or link -> toggle Include Team Donations and Events if you would like to team donation alerts available or toggle off if you only want individual donations.
+On the Services menu,
+select `Donor Drive` -> `select Extra Life` -> `add your ID or link` -> toggle `Include Team Donations and Events`
+if you would like to team donation alerts available or toggle off if you only want individual donations.
 
 ![miu1](miu1.png)
 
-The link didn't work for me (could be because I had just updated it), but the participant ID did. Make sure to click "Log In".
+The link didn't work for me (could be because I had just updated it), but the participant ID did.
+Make sure to click "Log In."
 
-Under events, go to Donations, then set up commands for the Donor Drive events. Note: there is a 1 minute delay between a donation and an event alert in MixItUp.
+Under events, go to Donations, then set up commands for the Donor Drive events.
+Note: there is a 1-minute delay between a donation and an event alert in MixItUp.
 
 ![miu2](miu2.png)
 
@@ -127,9 +151,21 @@ In this section, we will go over the minecraft side of the event. This includes 
 
 ---
 
-Session 1 starts at January 4, 2025 10:00 AM (CST) with a group huddle, a quick event overview, reveals of this seasons "twists" then all players will be released into the world at the same time. The session runs for 3 hours, with boogie rolls occurring at every half hour and hour mark. There will be a scheduled brb 10 minutes before the 3rd boogie roll, at 11:20 AM. Please be sure to return from brb in time for the roll. The end of the session will be announced in game, kicking off the hour of grind time. Utilize this time to work in and around your base, but don't venture too far, as life donos, loot drops, etc are all disabled during this time.
+Session 1 starts at January 4, 2025 10:00 AM (CST) with a group huddle, a quick event overview,
+reveals of this season's "twists" then all players will be released into the world at the same time.
+The session runs for 3 hours, with boogie rolls occurring at every half-hour and hour mark.
+There will be a scheduled brb 10 minutes before the third boogie roll, at 11:20 AM.
+Please be sure to return from brb in time for the roll.
+The end of the session will be announced in-game, kicking off the hour of grind time.
+Use this time to work in and around your base, but don't venture too far,
+as life donations, loot drops, etc. are all disabled during this time.
 
-The following 3 sessions will all be identical in format: Grind session, 3 hour play with boogie rolls and a brb, then another grind session. The final week there will be a warning at 12:30 PM for all players to prepare for the Grand Finale. 15 minutes later, all players will be teleported to an arena on the map (secret location) to fight until only 1 player is left standing. Life donations will be disabled, and all players will enter the Finale on a red life
+The following three sessions will all be identical in format: Grind session,
+3-hour play with boogie rolls and a brb, then another grind session.
+The final week there will be a warning at `12:30 PM` for all players to prepare for the Grand Finale.
+Fifteen minutes later,
+all players will be teleported to an arena on the map (secret location) to fight until only one player is left standing.
+Life donations will be disabled, and all players will enter the Finale on a red life
 
 ### Rules
 
@@ -138,9 +174,9 @@ The following 3 sessions will all be identical in format: Grind session, 3 hour 
 - No intentional deaths.
 - No griefing Gauntlet Dungeons.
 - Players __must__ remain inside their bases or local mine during `prep hour `and `wrap up hour`.
-- Self life donations are prohibited, utilize the community. Donation to other players is 100% legal and encouraged.
+- Self-life donations are prohibited, utilize the community. Donation to other players is 100% legal and encouraged.
 - Combat map __only__ be initiated by a RED player __OR__ a boogieman.
-- Theft is illegal! This is applicable  to __all players__, including RED players.
+- Theft is illegal! This is applicable to __all players__, including RED players.
 - Destruction should only come as a side effect of an attempted player kill. Destruction for the sake of destruction is __illegal__.
 - Participants __must be live__ during the stream time.
 - __No stream sniping!__ If you are not able to participate in the event that session, please stay only in your own teams' chats.
@@ -152,13 +188,19 @@ The following 3 sessions will all be identical in format: Grind session, 3 hour 
 
 ---
 
-You will start the event off with 3 lives, but be careful! Once you lose all 3 lives, you are out of the game. You can gain lives by receiving specific incentive donations. The first week of the event, the cost of a life is $5, with each week after increasing by $5.
+You will start the event off with three lives but be careful!
+Once you lose all three lives, you are out of the game.
+You can gain lives by receiving specific incentive donations.
+The first week of the event, the cost of a life is $5, with each week after increasing by $5.
 
 ### Boogiemen
 
 ---
 
-Boogiemen are players who have been infected with a dangerous virus. In order to cure themselves, they must kill another player before the end of the session. If they fail to do so, they will start the next session on a RED life. Boogiemen are chosen at random, and will be every 30 minutes after the session has started.
+Boogiemen are players who have been infected with a dangerous virus.
+To cure themselves, they must kill another player before the end of the session.
+If they fail to do so, they will start the next session on a RED life.
+Boogiemen are chosen at random, and will be every 30 minutes after the session has started.
 
 ### Prizes/Loot
 
@@ -186,37 +228,56 @@ There are 10 types of loot shulkers, all designed for different types of players
 - Orange - `Archer` Box
 
 Each box type will always contain the same loot, no randomization here!
-Several of the loot boxes contain empty spawners and/or spawn eggs. Place these carefully! Once placed, they can only be destroyed, not moved. Placing another spawn egg in a spawner will change the spawner type, but will consume the egg used.
+Several of the loot boxes contain empty spawners and/or spawn eggs. 
+Place these carefully!
+Once placed, they can only be destroyed, not moved.
+Placing another spawn egg in a spawner will change the spawner type, but will consume the egg used.
 
 #### Dungeons
 
 ---
 
-This year we will be introducing `Gauntlet Dungeons`, these are Well Structures, surrounded by Wither Roses. It has many floors full of Trial Spawners and chests for loot. At the very bottom of each Gauntlet Dungeon, players will have a chance at finding a loot shulker, based on the number of the incentives that have been redeemed on the server.
+This year we will be introducing `Gauntlet Dungeons`, these are `Well Structures`, surrounded by Wither Roses.
+It has many floors full of Trial Spawners and chests for loot.
+At the very bottom of each Gauntlet Dungeon, players will have a chance at finding a loot shulker,
+based on the number of the incentives that have been redeemed on the server.
 
 #### Loot Drops
 
 ---
 
-Another way to get your hands on some loot is by taking advantage of `cumulative donation loot drops`. Every time the event reaches a certain donation milestone, a loot drop will be triggered. Once triggered, loot will be dropped in the lower chests of the Gauntlet Dungeons. This loot will be available to all players, so be quick to grab it before someone else does! These drops don't disappear with the next drop, so these chests have the potential to contain a lot of loot!
+Another way to get your hands on some loot is by taking advantage of `cumulative donation loot drops`. 
+Every time the event reaches a certain donation milestone, a loot drop will be triggered.
+Once triggered, loot will be dropped in the lower chests of the Gauntlet Dungeons.
+This loot will be available to all players, so be quick to grab it before someone else does!
+These drops don't disappear with the next drop, so these chests have the potential to contain a lot of loot!
 
 ### Side Quests
 
 ---
 
-Each week an advancement will be announced in the first 15 minutes of the session. At the end of the session, any player who successfully completed this minecraft advancement will be granted ONE Netherite ingot. Side quest advancements are totally optional, and will scale in difficulty as each week progresses.
+Each week, an advancement will be announced in the first 15 minutes of the session.
+At the end of the session,
+any player who successfully completed this minecraft advancement will be granted ONE netherite ingot.
+Side quest advancements are totally optional, and will scale in difficulty as each week progresses.
 
 ### Settings
 
 ---
 
-This year we will be rolling out some new features that will be available to all players. These features are designed to make donation tracking a little easier so players don't _have_ to set up complicated donation notification systems. The settings we will go over in this section are [Life Effect Settings](#life-effect-settings), [Boogie Effect Settings](#boogie-effect-settings), and [Donation Effect Settings](#donation-effect-settings).
+This year we will be rolling out some new features that will be available to all players.
+These features are designed to make donation tracking a little easier
+so players don't _have_ to set up complicated donation notification systems.
+The settings we will go over in this section are [Life Effect Settings](#life-effect-settings),
+[Boogie Effect Settings](#boogie-effect-settings), and [Donation Effect Settings](#donation-effect-settings).
 
 #### Life Effect Settings
 
 ---
 
-In this section, we will go over the settings you can use for life effects. This refers to the effects that will happen when you receive a life donation. Below are the settings you can use and what they do.
+In this section, we will go over the settings you can use for life effects.
+This refers to the effects that will happen when you receive a life donation.
+Below are the settings you can use and what they do.
 
 ##### Toast
 `/settings life toast`
@@ -231,61 +292,85 @@ Plays a custom totem animation for the player who received the life donation. ![
 ##### Both
 `/settings life both`
 
-Sends a toast notification and plays a custom totem animation for the player who received the life donation. ![](life_both.gif)
+Sends a toast notification and plays a custom totem animation for the player who received the life donation.
+
+![](life_both.gif)
 
 ##### None
 `/settings life none`
 
-Disables all life effect settings, except for the chat message that is sent to the player who received the life donation. ![](life_none.gif)
+Disables all life effect settings,
+except for the chat message sent to the player who received the life donation.
+
+![](life_none.gif)
 
 #### Boogie Effect Settings
 
 ---
 
-In this section, we will go over the settings you can use for boogie effects. This refers to the effects that will happen when you become a boogieman. Below are the settings you can use and what they do.
+In this section, we will go over the settings you can use for boogie effects.
+This refers to the effects that will happen when you become a boogieman.
+Below are the settings you can use and what they do.
 
 ##### Particle
 `/settings boogie particle`
 
-This will enable particles to appear at your feet when you are a boogieman. ![](boogie_particle.gif)
+This will enable particles to appear at your feet when you are a boogieman.
+
+![](boogie_particle.gif)
 
 Due to concerns about visibility, these particles are smaller and disappear faster than normal.
 
 ##### Icon
 `/settings boogie icon`
 
-This will render an icon in the bottom right corner of your screen when you are a boogieman. ![](boogie_icon.gif)
+This will render an icon in the bottom right corner of your screen when you are a boogieman.
+
+![](boogie_icon.gif)
 
 ##### Both
 `/settings boogie both`
 
-This will enable particles to appear at your feet and render an icon in the bottom right corner of your screen when you are a boogieman. ![](boogie_both.gif)
+This will enable particles to appear at your feet and render an icon in the bottom right corner of your 
+screen when you are a boogieman. 
+
+![](boogie_both.gif)
 
 ##### None
 `/settings boogie none`
 
-Disables all boogie effect settings. ![](boogie_none.gif)
+Disables all boogie effect settings.
+
+![](boogie_none.gif)
 
 #### Donation Effect Settings
 
 ---
 
-In this section, we will go over the settings you can use for donation effects. This refers to the effects that will happen when you receive a donation. Below are the settings you can use and what they do.
+In this section, we will go over the settings you can use for donation effects.
+This refers to the effects that will happen when you receive a donation.
+Below are the settings you can use and what they do.
 
 ##### Chat
 `/settings donation chat`
 
-This will send a chat message to the player who received the donation. ![](donation_chat.gif)
+This will send a chat message to the player who received the donation. 
+
+![](donation_chat.gif)
 
 ##### Toast
 `/settings donation toast`
 
-This will send a toast notification to the player who received the donation. ![](donation_toast.gif)
+This will send a toast notification to the player who received the donation. 
+
+![](donation_toast.gif)
 
 ##### Both
 `/settings donation both`
 
-This will send a chat message and a toast notification to the player who received the donation. ![](donation_both.gif)
+This will send a chat message and a toast notification to the player who received the donation. 
+
+![](donation_both.gif)
 
 ##### None
 `/settings donation none`
@@ -296,7 +381,13 @@ This won't send any notifications to the player who received the donation.
 
 ---
 
-A new feature we are trying this year has to do with the teams you've been assigned to. You will be put into a "party" with your 2 other team members, this won't affect gameplay, but it will give you the ability to send messages to just your team. If you just need to send one message to your team you can use the command /party chat <message here>, or you can toggle party chat on or off by just running the command /party chat. When party chat is on, all normal messages will be sent to your party instead of the rest of the server, but when party chat is off, your chat messages will send globally like normal.
+A new feature we are trying this year has to do with the teams you've been assigned to.
+You will be put into a "party" with your two other team members,
+this won't affect gameplay, but it will allow you to send messages to just your team.
+If you just need to send one message to your team, you can use the command /party chat <message here>,
+or you can toggle party chat on or off by just running the command /party chat.
+When party chat is on, all normal messages will be sent to your party instead of the rest of the server,
+but when party chat is off, your chat messages will send globally like normal.
 
 ## FAQ
 
